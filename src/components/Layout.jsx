@@ -82,9 +82,9 @@ export default function Layout() {
           </div>
           <div>
             <b>Get in touch</b>
-            <span>Jodhpur, Rajasthan, India</span>
-            <a href="tel:+919000000000">+91 90000 00000</a>
-            <a href="mailto:info@itec.example">info@itec.example</a>
+            <span>D-179 Shankar Nagar, Pal Road, Jodhpur, Rajasthan, India</span>
+            <a href="tel:+919116091147">+91 91160 91147</a>
+            <a href="mailto:iteceducationjodhpur@gmail.com">iteceducationjodhpur@gmail.com</a>
           </div>
         </div>
         <div className="footer-bottom">

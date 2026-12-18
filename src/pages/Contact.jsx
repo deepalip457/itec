@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { ArrowRight, MapPin, Phone, Mail, CheckCircle2 } from "lucide-react";
-const WHATSAPP_NUMBER = "919000000000";
+const WHATSAPP_NUMBER = "+91 9116091147";
 export default function Contact() {
   const [form, setForm] = useState({
     name: "",
